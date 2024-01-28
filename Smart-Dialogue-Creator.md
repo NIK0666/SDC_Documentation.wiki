@@ -1,5 +1,3 @@
-# Smart Dialogue Creator
-
 This plugin is designed for convenient and rapid creation of dialogue scripts.
 
 
