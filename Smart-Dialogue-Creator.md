@@ -95,7 +95,7 @@ The editor is designed for creating global variables that for some reason cannot
 
 - On the left is the list of categories. Right-clicking in this panel allows you to add or delete a category.
 
-- On the right is the list of category variables **Variables** (more on this below)
+- On the right is the list of category **Variables** (more on this below)
 
 
 ## Variables
@@ -184,9 +184,9 @@ Right-clicking on an empty area of the graph opens a list of nodes that can be c
 
 ![image](https://github.com/NIK0666/SDC_Documentation/assets/11288703/5cb981bb-0527-4d70-b60b-27ef51e80d06)
 
-  - This node is the ancestor of all other nodes, except for **Change Started**, **Jump To**, and **Simple Event** nodes. 
+  - This node is the parent of all other nodes, except for **Change Started**, **Jump To**, and **Simple Event** nodes. 
 
-  - The execution of this node and its descendants starts at the input and continues at the output.
+  - The execution of this node and its children starts at the input and continues at the output.
   
   - It can have as many inputs and outputs as desired.
   
@@ -218,7 +218,7 @@ Right-clicking on an empty area of the graph opens a list of nodes that can be c
 
 ![image](https://github.com/NIK0666/SDC_Documentation/assets/11288703/bfc5cbbe-3d24-4daf-9eda-68e715365f7a)
 
-- This is a **subnode**, so it is absent from the main node list. It can be created inside the **Branch** node or its descendants.
+- This is a **subnode**, so it is absent from the main node list. It can be created inside the **Branch** node or its children.
 
 - Right-clicking on the **Branch** node opens a menu through which you can create a new phrase. Here you need to select the character who speaks it. 
 
